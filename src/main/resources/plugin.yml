@@ -1,0 +1,9 @@
+name: EffectSteal
+version: 1.0
+main: yourname.effects.EffectPlugin
+api-version: 1.20
+
+commands:
+  e:
+    description: Buff system
+    usage: /e <player> OR /e remove <buff>
